@@ -1,0 +1,522 @@
+<!--
+  ============================================================================
+  TELLES CUIDADOS — PÁGINA PRINCIPAL
+  ----------------------------------------------------------------------------
+  Site de uma página (one-page). O conteúdo está dividido em seções comentadas.
+  Para editar um texto, procure o comentário da seção correspondente.
+  Guia rápido de edição: documentos/COMO-EDITAR.md
+  ============================================================================
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ==========================================================
+       CONFIGURAÇÕES BÁSICAS DA PÁGINA
+       ========================================================== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telles Cuidados | Cuidado humanizado ao idoso no Rio de Janeiro</title>
+  <meta name="description" content="Lucinda Telles, técnica em enfermagem, oferece cuidado humanizado ao idoso no Rio de Janeiro: acompanhamento, companhia e apoio à rotina. Fale pelo WhatsApp.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FAF6EF">
+  <meta name="robots" content="index, follow">
+
+  <!-- ==========================================================
+       COMPARTILHAMENTO EM REDES SOCIAIS (OPEN GRAPH)
+       Quando o domínio for definido, troque og:image por uma URL
+       absoluta: https://www.seudominio.com.br/imagens/compartilhamento.jpg
+       ========================================================== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Telles Cuidados">
+  <meta property="og:title" content="Telles Cuidados | Cuidado humanizado ao idoso">
+  <meta property="og:description" content="Acompanhamento, companhia e apoio à rotina para pessoas idosas no Rio de Janeiro, com respeito e atenção.">
+  <meta property="og:image" content="imagens/compartilhamento.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Telles Cuidados — cuidado humanizado ao idoso, com a foto de Lucinda Telles">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ==========================================================
+       ÍCONES, FOTO PRINCIPAL E FOLHA DE ESTILOS
+       ========================================================== -->
+  <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="marca/icone-ios.png">
+  <link rel="preload" as="image" href="imagens/lucinda-768.jpg" imagesrcset="imagens/lucinda-480.jpg 480w, imagens/lucinda-768.jpg 768w" imagesizes="(max-width: 920px) 92vw, 440px">
+  <link rel="stylesheet" href="css/estilo.css">
+
+  <!-- ==========================================================
+       DADOS ESTRUTURADOS PARA O GOOGLE (JSON-LD)
+       Usa apenas informações confirmadas: nome, telefone, cidade,
+       Instagram e formação. Não inclui endereço nem horários.
+       ========================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Telles Cuidados",
+    "description": "Cuidado humanizado ao idoso no Rio de Janeiro: acompanhamento, companhia e apoio à rotina.",
+    "telephone": "+5521978088989",
+    "areaServed": { "@type": "City", "name": "Rio de Janeiro" },
+    "sameAs": ["https://www.instagram.com/telles_cuidados/"],
+    "founder": {
+      "@type": "Person",
+      "name": "Lucinda Telles",
+      "jobTitle": "Técnica em Enfermagem"
+    }
+  }
+  </script>
+</head>
+<body id="topo">
+
+  <!-- ==========================================================
+       BIBLIOTECA DE ÍCONES (SVG)
+       Desenhos reutilizados no site. Não aparece nada na tela;
+       cada símbolo é chamado depois pelo seu nome.
+       ========================================================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.1.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3Z"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12 4.5 4.5L19 7"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="i-heart-hands" viewBox="0 0 24 24">
+      <path d="M12 18.4S5.2 14.3 5.2 9.7A3.7 3.7 0 0 1 12 7.5a3.7 3.7 0 0 1 6.8 2.2c0 4.6-6.8 8.7-6.8 8.7Z"/>
+      <path d="M3 13.2c.9 3.9 4.5 6.8 9 6.8s8.1-2.9 9-6.8"/>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+      <path d="M4 11.5 12 4l8 7.5"/>
+      <path d="M6.5 10.5V20h11v-9.5"/>
+      <path d="M10 20v-5h4v5"/>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L4 20l1-4a8.5 8.5 0 1 1 16-4.5Z"/>
+      <path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/>
+    </symbol>
+    <symbol id="i-bowl" viewBox="0 0 24 24">
+      <path d="M4 12h16a8 8 0 0 1-16 0Z"/>
+      <path d="M9 8.5c0-1 .8-1.4.8-2.5M13.2 8.5c0-1 .8-1.4.8-2.5"/>
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <rect x="4" y="6" width="16" height="15" rx="2"/>
+      <path d="M8 3v4M16 3v4M4 10.5h16"/>
+      <path d="m9 15.5 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-person-heart" viewBox="0 0 24 24">
+      <circle cx="10" cy="8" r="3"/>
+      <path d="M4 20c0-3.3 2.7-6 6-6 1 0 2 .3 2.8.8"/>
+      <path d="M17.6 20.6s-3.5-2-3.5-4.4c0-1.2 1-2.1 2-2.1.8 0 1.3.4 1.5.9.2-.5.7-.9 1.5-.9 1 0 2 .9 2 2.1 0 2.4-3.5 4.4-3.5 4.4Z"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.7 5.7l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/>
+      <circle cx="12" cy="10" r="2.5"/>
+    </symbol>
+  </svg>
+
+  <!-- Atalho de acessibilidade: aparece ao navegar com a tecla Tab -->
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- ==========================================================
+       CABEÇALHO E MENU DE NAVEGAÇÃO
+       O menu vira um botão no celular (controlado por js/script.js).
+       Todos os links de WhatsApp já levam uma mensagem pronta.
+       Para trocar o número, substitua "5521978088989" em todo o arquivo.
+       ========================================================== -->
+  <header class="site-header" id="header">
+    <div class="container site-header__inner">
+
+      <!-- Logotipo: desenho + nome da marca -->
+      <a class="brand" href="#topo" aria-label="Telles Cuidados — voltar ao início">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path class="brand__heart" d="M24 35.2C24 35.2 10.8 27.2 10.8 18.4C10.8 14 14 10.8 18.2 10.8C20.9 10.8 23.1 12.4 24 14.4C24.9 12.4 27.1 10.8 29.8 10.8C34 10.8 37.2 14 37.2 18.4C37.2 27.2 24 35.2 24 35.2Z"/>
+          <path class="brand__cradle" d="M7.6 28.2C9.6 38.2 15.8 43.2 24 43.2C32.2 43.2 38.4 38.2 40.4 28.2"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Telles</span>
+          <span class="brand__sub">Cuidados</span>
+        </span>
+      </a>
+
+      <!-- Menu principal (links internos da página) -->
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+        <!-- Botão de WhatsApp que aparece dentro do menu no celular -->
+        <a class="btn btn--primary nav__cta" href="https://wa.me/5521978088989?text=Ol%C3%A1%2C%20Lucinda!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+          <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Falar no WhatsApp
+        </a>
+      </nav>
+
+      <!-- Botão de WhatsApp no cabeçalho (tela grande) -->
+      <a class="btn btn--primary btn--sm header__cta" href="https://wa.me/5521978088989?text=Ol%C3%A1%2C%20Lucinda!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+        <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        WhatsApp
+      </a>
+
+      <!-- Botão que abre/fecha o menu no celular -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+        <svg class="icon nav-toggle__open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon nav-toggle__close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ========================================================
+         SEÇÃO 1 — HERO (primeira dobra)
+         Título principal, chamada para o WhatsApp e foto.
+         ======================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Cuidado humanizado ao idoso · Rio de Janeiro</p>
+          <h1 id="hero-title">Mais do que cuidar, é oferecer <em>atenção e acolhimento</em>.</h1>
+          <p class="hero__lead">Acompanhamento e cuidado para pessoas idosas, com respeito à individualidade e atenção às necessidades de cada família.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/5521978088989?text=Ol%C3%A1%2C%20Lucinda!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Conversar no WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#servicos">
+              Conhecer os serviços
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+          <!-- Selos de confiança logo abaixo dos botões -->
+          <ul class="trust">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Técnica em Enfermagem</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Atendimento domiciliar</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Rio de Janeiro</li>
+          </ul>
+        </div>
+
+        <!-- Foto da profissional.
+             Para trocar a imagem, substitua os arquivos em imagens/
+             mantendo os nomes, ou atualize o src/srcset abaixo. -->
+        <figure class="hero__media">
+          <div class="hero__photo">
+            <img src="imagens/lucinda-768.jpg"
+                 srcset="imagens/lucinda-480.jpg 480w, imagens/lucinda-768.jpg 768w"
+                 sizes="(max-width: 920px) 92vw, 440px"
+                 width="768" height="1376"
+                 alt="Lucinda Telles, técnica em enfermagem"
+                 fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="hero__caption">
+            <strong>Lucinda Telles</strong>
+            <span>Técnica em Enfermagem</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 2 — SOBRE
+         Texto de apresentação da Lucinda e painel de princípios.
+         ======================================================== -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about__grid">
+
+        <!-- Painel lateral com os princípios do cuidado -->
+        <aside class="about__panel" aria-label="Princípios do cuidado">
+          <svg class="about__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M24 35.2C24 35.2 10.8 27.2 10.8 18.4C10.8 14 14 10.8 18.2 10.8C20.9 10.8 23.1 12.4 24 14.4C24.9 12.4 27.1 10.8 29.8 10.8C34 10.8 37.2 14 37.2 18.4C37.2 27.2 24 35.2 24 35.2Z" fill="currentColor"/>
+            <path d="M7.6 28.2C9.6 38.2 15.8 43.2 24 43.2C32.2 43.2 38.4 38.2 40.4 28.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+          </svg>
+          <p class="about__panel-title">Cuidado que começa pela escuta.</p>
+          <ul class="about__list">
+            <li>Escutar antes de agir</li>
+            <li>Respeitar o tempo de cada pessoa</li>
+            <li>Manter a família informada</li>
+          </ul>
+        </aside>
+
+        <!-- Texto de apresentação -->
+        <div class="about__content">
+          <p class="eyebrow">Sobre</p>
+          <h2 id="sobre-title">Uma presença atenta e respeitosa no dia a dia.</h2>
+          <p>Lucinda Telles é técnica em enfermagem e dedica seu trabalho ao cuidado humanizado de pessoas idosas, no Rio de Janeiro.</p>
+          <p>O atendimento parte de algo simples: ouvir, respeitar a individualidade e estar presente. Cada pessoa tem sua história, seus hábitos e seu próprio ritmo — e o cuidado se adapta a isso.</p>
+          <p>Além do apoio às atividades da rotina, o trabalho inclui companhia, atenção e comunicação próxima com a família, para que todos saibam como o cuidado está acontecendo.</p>
+          <p>O atendimento pode acontecer na casa do idoso e em outros locais, conforme a necessidade.</p>
+          <div class="signature">
+            <span class="signature__name">Lucinda Telles</span>
+            <span class="signature__role">Técnica em Enfermagem</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 3 — SERVIÇOS
+         Cada <li class="card"> é um serviço.
+         ATENÇÃO: validar estes serviços com a Lucinda antes de publicar.
+         ======================================================== -->
+    <section class="section services" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Serviços</p>
+          <h2 id="servicos-title">Formas de cuidado para o dia a dia</h2>
+          <p class="section__lead">O cuidado é organizado conforme a necessidade de cada idoso e de sua família. Algumas das formas de apoio:</p>
+        </header>
+
+        <ul class="card-grid">
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-heart-hands"/></svg></span>
+            <h3>Acompanhamento de idosos</h3>
+            <p>Presença e acompanhamento no dia a dia, com atenção ao que cada pessoa precisa.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span>
+            <h3>Auxílio nas atividades da rotina</h3>
+            <p>Apoio em tarefas simples, respeitando o ritmo e a autonomia do idoso.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
+            <h3>Companhia e atenção</h3>
+            <p>Conversa, escuta e presença para tornar os dias mais leves e menos solitários.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-bowl"/></svg></span>
+            <h3>Apoio na alimentação</h3>
+            <p>Acompanhamento durante as refeições, conforme a rotina e a orientação da família.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+            <h3>Acompanhamento em consultas</h3>
+            <p>Companhia e apoio em consultas, exames e outros compromissos.</p>
+          </li>
+          <li class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-person-heart"/></svg></span>
+            <h3>Cuidado conforme a necessidade</h3>
+            <p>Atendimento adaptado às necessidades individuais de cada idoso.</p>
+          </li>
+        </ul>
+
+        <p class="services__note">As necessidades são conversadas antes do início do atendimento. Fale pelo WhatsApp para entender o que se aplica ao seu caso.</p>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 4 — DIFERENCIAIS
+         Valores do atendimento. Não são certificações.
+         ======================================================== -->
+    <section class="section values" id="diferenciais" aria-labelledby="diferenciais-title">
+      <div class="container">
+        <header class="section__head section__head--light">
+          <p class="eyebrow">Diferenciais</p>
+          <h2 id="diferenciais-title">O que orienta cada atendimento</h2>
+          <p class="section__lead">Valores presentes no cuidado, todos os dias.</p>
+        </header>
+
+        <ol class="values__grid">
+          <li class="value">
+            <span class="value__num">01</span>
+            <h3>Cuidado humanizado</h3>
+            <p>Olhar para a pessoa antes da tarefa. Cuidar com atenção, não apenas com técnica.</p>
+          </li>
+          <li class="value">
+            <span class="value__num">02</span>
+            <h3>Respeito à individualidade</h3>
+            <p>Cada idoso tem sua história, seus hábitos e seu tempo. O cuidado se adapta a isso.</p>
+          </li>
+          <li class="value">
+            <span class="value__num">03</span>
+            <h3>Atenção e paciência</h3>
+            <p>Sem pressa e sem imposições, no ritmo de quem é cuidado.</p>
+          </li>
+          <li class="value">
+            <span class="value__num">04</span>
+            <h3>Comprometimento</h3>
+            <p>Presença e responsabilidade com o que foi combinado com a família.</p>
+          </li>
+          <li class="value">
+            <span class="value__num">05</span>
+            <h3>Comunicação com familiares</h3>
+            <p>Informação clara sobre o dia a dia e sobre o que merece atenção.</p>
+          </li>
+          <li class="value">
+            <span class="value__num">06</span>
+            <h3>Dedicação ao bem-estar</h3>
+            <p>Cuidado que considera conforto, autonomia e dignidade.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 5 — COMO FUNCIONA
+         Três passos do primeiro contato até o atendimento.
+         ======================================================== -->
+    <section class="section steps-section" id="como-funciona" aria-labelledby="como-title">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow">Como funciona</p>
+          <h2 id="como-title">Do primeiro contato ao cuidado</h2>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3>Você chama no WhatsApp</h3>
+            <p>Conte quem precisa de cuidado e o que a família está buscando.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3>Conversamos sobre a necessidade</h3>
+            <p>Entendemos a rotina, as necessidades e as dúvidas antes de qualquer combinado.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3>Definimos o atendimento</h3>
+            <p>Juntos, combinamos como o cuidado vai acontecer.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 6 — PERGUNTAS FREQUENTES
+         Cada <details> é uma pergunta. O <summary> é o título
+         clicável; o <p> dentro dele é a resposta.
+         ======================================================== -->
+    <section class="section faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="faq__head">
+          <p class="eyebrow">Dúvidas</p>
+          <h2 id="faq-title">Perguntas frequentes</h2>
+          <p class="section__lead">Se a sua dúvida não estiver aqui, fale diretamente pelo WhatsApp.</p>
+        </div>
+
+        <div class="faq__list">
+          <details>
+            <summary>O atendimento é feito na casa do idoso?</summary>
+            <p>Sim. O cuidado pode acontecer na casa da família e também em outros locais, conforme a necessidade.</p>
+          </details>
+          <details>
+            <summary>Quais regiões são atendidas?</summary>
+            <p>O atendimento é no Rio de Janeiro. Pelo WhatsApp você confirma a disponibilidade para o seu endereço.</p>
+          </details>
+          <details>
+            <summary>Como funciona o primeiro contato?</summary>
+            <p>É pelo WhatsApp. Você conta a situação, tira dúvidas e entende como o cuidado pode ser organizado.</p>
+          </details>
+          <details>
+            <summary>Os valores e a disponibilidade são fixos?</summary>
+            <p>Valores e disponibilidade são combinados diretamente pelo WhatsApp, conforme a necessidade de cada caso.</p>
+          </details>
+          <details>
+            <summary>Como tirar dúvidas antes de contratar?</summary>
+            <p>Fale pelo WhatsApp. O primeiro contato serve para entender a necessidade da família e esclarecer dúvidas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 7 — CONTATO
+         Chamada final para o WhatsApp e link do Instagram.
+         ======================================================== -->
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="contact__card">
+          <p class="eyebrow">Contato</p>
+          <h2 id="contato-title">Vamos conversar sobre o cuidado que você procura?</h2>
+          <p class="contact__lead">Fale diretamente com a Lucinda pelo WhatsApp. O primeiro contato serve para entender a necessidade da família e esclarecer dúvidas.</p>
+          <div class="contact__actions">
+            <a class="btn btn--light btn--lg" href="https://wa.me/5521978088989?text=Ol%C3%A1%2C%20Lucinda!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+              <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              Falar no WhatsApp
+            </a>
+            <a class="btn btn--outline-light" href="https://www.instagram.com/telles_cuidados/" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+              Instagram
+            </a>
+          </div>
+          <p class="contact__meta">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Atendimento no Rio de Janeiro</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(21) 97808-8989</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================
+       RODAPÉ
+       Logotipo, links de navegação e contatos.
+       ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="#topo" aria-label="Telles Cuidados — voltar ao início">
+          <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path class="brand__heart" d="M24 35.2C24 35.2 10.8 27.2 10.8 18.4C10.8 14 14 10.8 18.2 10.8C20.9 10.8 23.1 12.4 24 14.4C24.9 12.4 27.1 10.8 29.8 10.8C34 10.8 37.2 14 37.2 18.4C37.2 27.2 24 35.2 24 35.2Z"/>
+            <path class="brand__cradle" d="M7.6 28.2C9.6 38.2 15.8 43.2 24 43.2C32.2 43.2 38.4 38.2 40.4 28.2"/>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name">Telles</span>
+            <span class="brand__sub">Cuidados</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Cuidado humanizado ao idoso, com respeito, atenção e presença.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegação do rodapé">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <a href="https://wa.me/5521978088989?text=Ol%C3%A1%2C%20Lucinda!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." target="_blank" rel="noopener">
+          <svg class="icon icon--fill" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          (21) 97808-8989
+        </a>
+        <a href="https://www.instagram.com/telles_cuidados/" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+          @telles_cuidados
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="ano">2026</span> Telles Cuidados. Todos os direitos reservados.</p>
+      <p>Atendimento no Rio de Janeiro · Site institucional</p>
+    </div>
+  </footer>
+
+  <!-- Comportamento do menu e pequenos ajustes visuais -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
